@@ -21,9 +21,18 @@ I like declarative systems, self-hosted services, and tools that make studying a
 | **[oneplus-7t-pro-finasu-susfs](https://github.com/mugdad1/oneplus-7t-pro-finasu-susfs)** | FinaSU + SUSFS 2.4 kernel workspace for LineageOS 24 on the OnePlus 7T Pro |
 | **[esp8266-ac-control](https://github.com/mugdad1/esp8266-ac-control)** | Wi-Fi AC control from an ESP8266 — no cloud, no bloat |
 
-## Tools I reach for
+## Stack & skills
 
-[![My stack](https://skillicons.dev/icons?i=nix,linux,bash,c,cpp,python,java,js,php,docker,git,flutter&theme=dark)](https://skillicons.dev/)
+**Languages**  
+[![Languages](https://skillicons.dev/icons?i=c,cpp,python,java,js,php,bash&theme=dark)](https://skillicons.dev/)
+
+**Systems, infra & tools**  
+[![Systems and tools](https://skillicons.dev/icons?i=nix,linux,docker,git,github,nginx&theme=dark)](https://skillicons.dev/)
+
+**Mobile, web & data**  
+[![Mobile, web and data](https://skillicons.dev/icons?i=android,flutter,dart,html,css,mysql,sqlite&theme=dark)](https://skillicons.dev/)
+
+Also working with: NixOS flakes, systemd, Docker Compose, Tailscale/Headscale, service workers & PWAs, kernel modules, and Magisk modules.
 
 ---
 
