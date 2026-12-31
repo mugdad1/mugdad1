@@ -30,7 +30,8 @@ I like declarative systems, self-hosted services, and tools that make studying a
 [![Systems and tools](https://skillicons.dev/icons?i=nix,linux,docker,git,github,nginx&theme=dark)](https://skillicons.dev/)
 
 **Mobile, web & data**  
-[![Mobile, web and data](https://skillicons.dev/icons?i=android,flutter,dart,html,css,mysql,sqlite&theme=dark)](https://skillicons.dev/)
+[![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)](https://www.android.com/)
+[![Mobile, web and data](https://skillicons.dev/icons?i=flutter,dart,html,css,mysql,sqlite&theme=dark)](https://skillicons.dev/)
 
 Also working with: NixOS flakes, systemd, Docker Compose, Tailscale/Headscale, service workers & PWAs, kernel modules, and Magisk modules.
 
