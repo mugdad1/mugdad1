@@ -20,7 +20,6 @@ I like declarative systems, self-hosted services, and tools that make studying a
 | **[mugdad-os](https://github.com/mugdad1/mugdad-os)** | My NixOS flake: laptops, home server, and self-hosted services in one repo |
 | **[oneplus-7t-pro-finasu-susfs](https://github.com/mugdad1/oneplus-7t-pro-finasu-susfs)** | FinaSU + SUSFS 2.4 kernel workspace for LineageOS 24 on the OnePlus 7T Pro |
 | **[esp8266-ac-control](https://github.com/mugdad1/esp8266-ac-control)** | Wi-Fi AC control from an ESP8266 — no cloud, no bloat |
-| **[kfu-scheduler](https://github.com/mugdad1/kfu-scheduler)** | Conflict-free timetable generator for KFU students |
 
 ## Tools I reach for
 
